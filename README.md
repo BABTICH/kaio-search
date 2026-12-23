@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="2986" height="1280" alt="Gemini_Generated_Image_4432fe7089dca0d5" src="https://github.com/user-attachments/assets/85b8df8d-9592-4e7f-9cd4-f73ce05ba9dc" />
+<img width="3299" height="624" alt="kaio-search-logo" src="https://github.com/user-attachments/assets/e01457dc-5c78-4bbe-bc81-d464d9b74b25" />
 
 **Unified web intelligence and codebase search for AI agents.**
 
